@@ -1,2 +1,4 @@
 Hi, this is my first GitHub project!
   I’m just starting my coding journey. 🚀
+
+I’m super excited to learn and grow!
